@@ -1,0 +1,10 @@
+{
+    "name": "leonardofgonzaga/cents",
+    "description": "Manipulate monetary value as cents",
+    "autoload": {
+        "psr-4": {
+            "Leonardofgonzaga\\Cents\\": "src/"
+        }
+    },
+    "require": {}
+}
